@@ -30,6 +30,7 @@ const PRODUCTS = [
       "A complete billing and business management solution for retailers. Create invoices, manage purchases, generate barcodes, track sales, and keep an eye on your business with powerful reports.",
     color: "#2563eb",
     colorSoft: "#dbeafe",
+    cardBg: "#EAF3FF",
     icon: ShoppingCart,
     image: "/POS.png",
     features: [
@@ -62,6 +63,7 @@ const PRODUCTS = [
       "Share your product catalogue directly with customers, receive orders digitally, and stay ahead with upcoming order visibility. Manage your orders and understand your business with detailed reports.",
     color: "#f97316",
     colorSoft: "#ffedd5",
+    cardBg: "#FFF1E8",
     icon: BookOpen,
     image: "/CATA.png",
     features: [
@@ -94,6 +96,7 @@ const PRODUCTS = [
       "A lightning-fast billing calculator built for quick counter transactions. Keep adding amounts as you bill and turn the calculation directly into an invoice without slowing down the customer.",
     color: "#7c3aed",
     colorSoft: "#ede9fe",
+    cardBg: "#F2EDFF",
     icon: Calculator,
     image: "/Calci.png",
     features: [
@@ -126,6 +129,7 @@ const PRODUCTS = [
       "A complete event management platform to create events, manage attendees, collect payments, track ticket sales, and monitor your event performance in real time.",
     color: "#059669",
     colorSoft: "#d1fae5",
+    cardBg: "#E8F8F1",
     icon: CalendarDays,
     image: "/Attendees App Feature Overview.png",
     features: [
@@ -158,30 +162,30 @@ const ProductsSection = () => {
   return (
     <section
       id="products"
-      className="relative isolate w-full overflow-hidden bg-[#080D17] py-10 text-white"
+      className="relative isolate w-full overflow-hidden bg-[#F5F8FC] py-10 text-slate-900"
     >
       {/* Subtle ambient lighting */}
-      <div className="pointer-events-none absolute -top-40 left-[-10%] h-[420px] w-[420px] rounded-full bg-blue-600/10 blur-[120px]" />
-      <div className="pointer-events-none absolute right-[-10%] top-[18%] h-[460px] w-[460px] rounded-full bg-emerald-500/[0.08] blur-[130px]" />
-      <div className="pointer-events-none absolute bottom-[-12rem] left-[30%] h-[420px] w-[420px] rounded-full bg-violet-600/[0.08] blur-[130px]" />
-      <div className="pointer-events-none absolute inset-0 opacity-[0.035] [background-image:linear-gradient(rgba(255,255,255,.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.5)_1px,transparent_1px)] [background-size:56px_56px]" />
+      <div className="pointer-events-none absolute -top-40 left-[-10%] h-[420px] w-[420px] rounded-full bg-blue-300/25 blur-[120px]" />
+      <div className="pointer-events-none absolute right-[-10%] top-[18%] h-[460px] w-[460px] rounded-full bg-emerald-300/20 blur-[130px]" />
+      <div className="pointer-events-none absolute bottom-[-12rem] left-[30%] h-[420px] w-[420px] rounded-full bg-violet-300/20 blur-[130px]" />
+      <div className="pointer-events-none absolute inset-0 opacity-[0.45] [background-image:linear-gradient(rgba(100,116,139,.07)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,.07)_1px,transparent_1px)] [background-size:56px_56px]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section heading */}
         <div className="mx-auto mb-9 max-w-3xl text-center sm:mb-12">
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.045] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.22em] text-slate-300 shadow-lg shadow-black/10 sm:text-xs">
+          <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.22em] text-slate-600 shadow-sm shadow-slate-200/60 sm:text-xs">
             <span className="h-1.5 w-1.5 rounded-full bg-[#38D6B0] shadow-[0_0_12px_rgba(56,214,176,.8)]" />
             The Sellar Ecosystem
           </span>
 
-          <h2 className="mt-5 text-3xl font-black leading-[1.12] tracking-tight text-white sm:text-4xl md:text-5xl lg:text-[3.5rem]">
+          <h2 className="mt-5 text-3xl font-black leading-[1.12] tracking-tight text-slate-900 sm:text-4xl md:text-5xl lg:text-[3.5rem]">
             Everything Your Business Needs.
-            <span className="mt-1 block bg-gradient-to-r from-white via-slate-200 to-slate-500 bg-clip-text text-transparent">
+            <span className="mt-1 block bg-gradient-to-r from-slate-800 via-slate-700 to-slate-500 bg-clip-text text-transparent">
               One Powerful Ecosystem.
             </span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base md:text-lg">
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base md:text-lg">
             Smart tools for billing, digital orders, fast transactions and
             business growth - all working together in one place.
           </p>
@@ -203,13 +207,13 @@ const ProductsSection = () => {
                 }}
                 className={`group flex min-h-[54px] items-center gap-2.5 rounded-xl border px-3 py-3 text-left text-xs font-bold transition-all duration-300 sm:min-h-0 sm:justify-center sm:px-5 sm:text-sm ${
                   isSelected
-                    ? "border-white/20 bg-white/[0.10] text-white shadow-[0_8px_30px_rgba(0,0,0,.22)]"
-                    : "border-white/[0.08] bg-white/[0.025] text-slate-400 hover:border-white/20 hover:bg-white/[0.06] hover:text-white"
+                    ? "border-slate-200 bg-white text-slate-900 shadow-[0_8px_24px_rgba(15,23,42,.08)]"
+                    : "border-slate-200/80 bg-white/65 text-slate-600 hover:border-slate-300 hover:bg-white hover:text-slate-900"
                 }`}
                 style={
                   isSelected
                     ? {
-                        boxShadow: `inset 0 0 0 1px ${item.color}35, 0 8px 30px rgba(0,0,0,.22)`,
+                        boxShadow: `inset 0 0 0 1px ${item.color}35, 0 8px 24px rgba(15,23,42,.08)`,
                       }
                     : undefined
                 }
@@ -243,8 +247,11 @@ const ProductsSection = () => {
             Desktop layout remains same
         ====================================================== */}
         <div
-          className="relative hidden overflow-hidden rounded-2xl border border-white/[0.09] bg-[radial-gradient(ellipse_at_18%_48%,rgba(255,255,255,0.025),transparent_48%),linear-gradient(135deg,#0C1320_0%,#0D1421_52%,#0A111D_100%)] shadow-[0_30px_100px_rgba(0,0,0,.34)] md:block sm:rounded-[28px] lg:rounded-[32px]"
-          style={{ "--product-accent": product.color }}
+          className="relative hidden overflow-hidden rounded-2xl border border-white/20 shadow-[0_30px_100px_rgba(0,0,0,.22)] md:block sm:rounded-[28px] lg:rounded-[32px]"
+          style={{
+            "--product-accent": product.color,
+            background: `linear-gradient(135deg, ${product.cardBg} 0%, #FFFFFF 100%)`,
+          }}
         >
           <div
             className="absolute inset-x-0 top-0 h-px"
@@ -301,14 +308,14 @@ const ProductsSection = () => {
                   PRODUCT {product.number}
                 </span>
 
-                <span className="h-px w-8 bg-white/15" />
+                <span className="h-px w-8 bg-slate-300" />
 
-                <span className="text-xs font-medium text-slate-500 sm:text-sm">
+                <span className="text-xs font-semibold text-slate-600 sm:text-sm">
                   {product.shortName}
                 </span>
               </div>
 
-              <h3 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl lg:text-[2.8rem]">
+              <h3 className="text-3xl font-black leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.8rem]">
                 {product.name}
 
                 {product.id === "events" && (
@@ -331,7 +338,7 @@ const ProductsSection = () => {
               </p>
 
               {product.description && (
-                <p className="mt-4 max-w-xl text-sm leading-7 text-slate-400 sm:mt-5 sm:text-base">
+                <p className="mt-4 max-w-xl text-sm leading-7 text-slate-600 sm:mt-5 sm:text-base">
                   {product.description}
                 </p>
               )}
@@ -345,7 +352,7 @@ const ProductsSection = () => {
                     return (
                       <div
                         key={feature.title}
-                        className="group flex min-h-[72px] items-center gap-3 rounded-xl border border-white/[0.075] bg-white/[0.035] p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-white/15 hover:bg-white/[0.065] sm:min-h-[82px] sm:gap-3.5 sm:p-4"
+                        className="group flex min-h-[72px] items-center gap-3 rounded-xl border border-slate-900/[0.08] bg-white/65 p-3.5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-900/15 hover:bg-white/90 sm:min-h-[82px] sm:gap-3.5 sm:p-4"
                       >
                         <span
                           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11"
@@ -359,11 +366,11 @@ const ProductsSection = () => {
                         </span>
 
                         <div className="min-w-0">
-                          <span className="mb-1 block text-[9px] font-bold uppercase tracking-[0.16em] text-slate-600">
+                          <span className="mb-1 block text-[9px] font-bold uppercase tracking-[0.16em] text-slate-500">
                             FEATURE 0{index + 1}
                           </span>
 
-                          <h4 className="text-xs font-bold leading-snug text-slate-200 sm:text-sm">
+                          <h4 className="text-xs font-bold leading-snug text-slate-800 sm:text-sm">
                             {feature.title}
                           </h4>
                         </div>
@@ -384,33 +391,22 @@ const ProductsSection = () => {
           {PRODUCTS.map((item) => (
             <div
               key={item.id}
-              className="relative overflow-hidden rounded-2xl border border-white/[0.09] bg-[radial-gradient(ellipse_at_18%_48%,rgba(255,255,255,0.025),transparent_48%),linear-gradient(135deg,#0C1320_0%,#0D1421_52%,#0A111D_100%)] shadow-[0_30px_100px_rgba(0,0,0,.34)]"
+              className="relative overflow-hidden rounded-2xl border border-white/30 shadow-[0_20px_55px_rgba(0,0,0,.18)]"
+              style={{
+                background: `linear-gradient(135deg, ${item.cardBg} 0%, #FFFFFF 100%)`,
+              }}
             >
               {/* Product Image */}
               <div className="relative flex min-h-[230px] items-center justify-center p-4">
-                <div
-                  className="pointer-events-none absolute left-1/2 top-1/2 h-[58%] w-[68%] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[65px]"
-                  style={{
-                    backgroundColor: item.color,
-                    opacity: 0.16,
-                  }}
-                />
 
-                <div
-                  className="relative z-10 flex w-full items-center justify-center"
-                  style={{
-                    mixBlendMode: "screen",
-                    WebkitMaskImage:
-                      "radial-gradient(ellipse 78% 76% at 50% 48%, #000 48%, rgba(0,0,0,.92) 66%, rgba(0,0,0,.45) 83%, transparent 100%)",
-                    maskImage:
-                      "radial-gradient(ellipse 78% 76% at 50% 48%, #000 48%, rgba(0,0,0,.92) 66%, rgba(0,0,0,.45) 83%, transparent 100%)",
-                  }}
-                >
+
+                <div className="relative z-10 flex w-full items-center justify-center">
                   <img
                     src={item.image}
                     alt={`${item.name} product preview`}
                     loading="lazy"
-                    className="max-h-[280px] w-full max-w-full object-contain"
+                    decoding="async"
+                    className="block h-auto max-h-[340px] w-full max-w-full object-contain object-center"
                   />
                 </div>
               </div>
@@ -429,14 +425,14 @@ const ProductsSection = () => {
                     PRODUCT {item.number}
                   </span>
 
-                  <span className="h-px w-8 bg-white/15" />
+                  <span className="h-px w-8 bg-slate-300" />
 
-                  <span className="text-xs font-medium text-slate-500">
+                  <span className="text-xs font-semibold text-slate-600">
                     {item.shortName}
                   </span>
                 </div>
 
-                <h3 className="text-3xl font-black leading-tight tracking-tight text-white">
+                <h3 className="text-3xl font-black leading-tight tracking-tight text-slate-900">
                   {item.name}
 
                   {item.id === "events" && (
@@ -458,7 +454,7 @@ const ProductsSection = () => {
                 </p>
 
                 {item.description && (
-                  <p className="mt-4 text-sm leading-7 text-slate-400">
+                  <p className="mt-4 text-sm leading-7 text-slate-600">
                     {item.description}
                   </p>
                 )}
@@ -472,7 +468,7 @@ const ProductsSection = () => {
                       return (
                         <div
                           key={feature.title}
-                          className="group flex min-h-[88px] flex-col justify-center gap-2 rounded-xl border border-white/[0.075] bg-white/[0.035] p-3 transition-all duration-300"
+                          className="group flex min-h-[88px] flex-col justify-center gap-2 rounded-xl border border-slate-900/[0.08] bg-white/65 p-3 shadow-sm transition-all duration-300"
                         >
                           <span
                             className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border"
@@ -486,11 +482,11 @@ const ProductsSection = () => {
                           </span>
 
                           <div className="min-w-0">
-                            <span className="mb-1 block text-[8px] font-bold uppercase tracking-[0.12em] text-slate-600">
+                            <span className="mb-1 block text-[8px] font-bold uppercase tracking-[0.12em] text-slate-500">
                               FEATURE 0{index + 1}
                             </span>
 
-                            <h4 className="text-[11px] font-bold leading-snug text-slate-200">
+                            <h4 className="text-[11px] font-bold leading-snug text-slate-800">
                               {feature.title}
                             </h4>
                           </div>
@@ -504,7 +500,7 @@ const ProductsSection = () => {
           ))}
         </div>
 
-        <p className="mt-5 text-center text-[11px] font-medium tracking-wide text-slate-600 sm:mt-6 sm:text-xs">
+        <p className="mt-5 text-center text-[11px] font-medium tracking-wide text-slate-500 sm:mt-6 sm:text-xs">
           One connected ecosystem. Simple tools. Better business.
         </p>
       </div>
