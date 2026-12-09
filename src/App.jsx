@@ -15,7 +15,6 @@ import WhoCanUseSection from './Component/WhoCanUseSellar/WhoCanUseSellar';
 import WebAppSection from './Component/WebAppSection/WebAppSection';
 import ProductsSection from './Component/OurProducts/OurProducts';
 import FAQ from './Component/FAQ/FAQ';
-import FestiveFloatingBanner from './Component/FestiveOffer/FestiveFloatingBanner';
 import ContactPopup from './Component/ContactPopup/ContactPopup';
 import { FaWhatsapp } from "react-icons/fa6";
 
@@ -61,9 +60,6 @@ const App = () => {
       <div id="contact"><Contact /></div>
       <Footer />
 
-
-      {/* Floating festive offer banner */}
-      <FestiveFloatingBanner />
 
       {/* Timed contact form popup */}
       <ContactPopup />
